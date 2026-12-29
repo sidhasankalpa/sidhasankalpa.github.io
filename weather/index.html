@@ -1764,7 +1764,7 @@
     if (comboChart) comboChart.destroy();
 
     const labels = daily.time.map(t =>
-      new Date(t + 'T00:00:00').toLocaleDateString('en-US', { weekday: 'short', month: 'numeric', day: 'numeric' })
+      new Date(t + 'T00:00:00').toLocaleDateString('en-GB', { weekday: 'short', day: 'numeric', month: 'numeric' })
     );
 
     const tempColors = daily.temperature_2m_max.map(tC => {
